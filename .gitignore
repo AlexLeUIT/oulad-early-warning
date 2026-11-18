@@ -1,0 +1,23 @@
+# Python virtual environment - recreate it from requirements.txt
+.venv/
+
+# Jupyter and Python caches
+.ipynb_checkpoints/
+__pycache__/
+
+# Raw file too large for GitHub (453.8 MB > 100 MB limit) - download link in README.md
+data/raw/studentVle.csv
+*.zip
+
+# Personal working notes for Claude Code - not part of the submission
+CLAUDE.md
+GUIDE_*.md
+
+# Editor and operating system files
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Scratch notebooks
+Untitled*.ipynb
