@@ -46,6 +46,6 @@ Notebooks 03–06 use `cutoff_week = 4` by default; change it to 8 or 12 to repr
 
 [TODO — add Google Colab instructions.]
 
-## Use of generative AI
+<!-- ## Use of generative AI
 
-Claude Code (Anthropic) was used as a tutor: it drafted step-by-step guides, explained the code and checked outputs. All code was typed, run and verified by the author. Details are in Section 1.3 of the report. [TODO — keep consistent with Section 1.3.]
+Claude Code (Anthropic) was used as a tutor: it drafted step-by-step guides, explained the code and checked outputs. All code was typed, run and verified by the author. Details are in Section 1.3 of the report. [TODO — keep consistent with Section 1.3.] -->
