@@ -44,7 +44,7 @@ py -3.13 -m venv .venv
 Open the notebooks in VS Code (Jupyter extension), select the `.venv` kernel, and run them in order (01 → 06) with **Restart** and **Run All**.
 Notebooks 03–06 use `cutoff_week = 4` by default; change it to 8 or 12 to reproduce the other cutoffs.
 
-[TODO — add Google Colab instructions.]
+<!-- [TODO — add Google Colab instructions.] -->
 
 <!-- ## Use of generative AI
 
