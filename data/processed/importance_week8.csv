@@ -1,0 +1,37 @@
+Week,Feature,Importance
+8,mean_score,0.285672721597324
+8,active_days,0.12976144235969259
+8,total_clicks,0.11268761548336803
+8,n_submitted,0.09270443785693397
+8,date_registration,0.0474531020338271
+8,n_due,0.04015313942097784
+8,imd_band,0.03991390594490883
+8,studied_credits,0.03229425594653629
+8,highest_education_Lower Than A Level,0.024552308128375135
+8,code_module_GGG,0.021330320823212016
+8,num_of_prev_attempts,0.01861568721023171
+8,code_module_FFF,0.016784719117901643
+8,code_module_DDD,0.012828064409169202
+8,code_module_BBB,0.011149489271683584
+8,highest_education_A Level or Equivalent,0.010777699865646697
+8,gender,0.010286779134117442
+8,age_band,0.009680128038561884
+8,code_module_AAA,0.009574722975667577
+8,code_module_EEE,0.00733132036823784
+8,disability,0.006181435779612161
+8,region_West Midlands Region,0.005090145773041906
+8,highest_education_HE Qualification,0.004842332608362404
+8,region_North Western Region,0.004727910353616341
+8,region_East Midlands Region,0.004577623648235874
+8,region_London Region,0.004539162401211012
+8,region_South West Region,0.004243002505136155
+8,region_South Region,0.004229945037184956
+8,region_East Anglian Region,0.0041732730164272805
+8,region_Wales,0.0039427280480147115
+8,region_Scotland,0.00382481140340229
+8,region_South East Region,0.003755158569878553
+8,region_Yorkshire Region,0.0033732986138529397
+8,region_North Region,0.0033344683341273106
+8,region_Ireland,0.002934522485799915
+8,highest_education_No Formal quals,0.0019969305535024124
+8,highest_education_Post Graduate Qualification,0.0006813908822203826
