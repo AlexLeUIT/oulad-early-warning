@@ -96,15 +96,3 @@ These steps have not yet been tested on Colab. They need Python 3.11 or later (c
 4. For notebook 07, upload `studentVle.csv` to `/content/oulad-early-warning/data/raw/` first.
 
 Do not install the full `requirements.txt` on Colab, because it would replace Colab's own `ipykernel`. Pip may warn about version conflicts with packages that are already installed. Files created in Colab are lost when the runtime is deleted, so download any results you need.
-
-## Use of generative AI
-
-Claude Code (Anthropic) drafted step by step guides containing notebook code, explained the code, checked outputs and edited this README. The author used the guides to build and run the notebooks. Claude Code also worked directly on these parts:
-
-- **Notebook 09:** it reran the author's code outside the notebook to read the parameters selected for weeks 8 and 12. The scores matched the author's saved results. Notebook 11 repeats this check.
-- **Notebook 10:** it wrote the last two code cells, removed six duplicate cells and moved six existing cells.
-- **Notebook 11:** it drafted the code and the guide.
-- **XGBoost:** it added the XGBoost cells to notebooks 06, 08, 09, 10 and 11 and ran them for all three cutoffs.
-- **Notebook 12:** it wrote the notebook and its guide and ran it for all three cutoffs.
-
-Claude in Cowork helped draft and edit the report text. Section 1.3 of the report explains why and how AI was used and how its output was checked.
