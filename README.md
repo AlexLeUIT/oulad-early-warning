@@ -11,9 +11,9 @@ The accompanying report is written for a data scientist in the Open University's
 
 Models are trained on the 2013 presentations and tested on the 2014 presentations. The project addresses three research questions:
 
-1. **RQ1 (main):** How does the macro F1 of predicting `final_result` and `at_risk` change between the week 4, week 8 and week 12 cutoffs, compared with a baseline that always predicts the most frequent class?
+1. **RQ1:** How do the accuracy, precision, recall and macro F1 of predicting `final_result` and `at_risk`, and the AUC for `at_risk`, change between the week 4, week 8 and week 12 cutoffs, compared with a baseline that always predicts the most frequent class?
 2. **RQ2:** By how much does a random 80/20 split overestimate macro F1 compared with a temporal split that trains on 2013 and tests on 2014?
-3. **RQ3:** Does the recall of the at risk class differ between learner groups defined by IMD band, disability, gender and age band, and does that gap narrow or widen from week 4 to week 12?
+3. **RQ3:** Do the recall and the false alarm rate of the at risk class differ between learner groups defined by IMD band, disability, gender and age band, and do these gaps narrow or widen from week 4 to week 12?
 
 ## Dataset
 
